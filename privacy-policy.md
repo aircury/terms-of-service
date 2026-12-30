@@ -1,88 +1,84 @@
 # Privacy policy
 
-## Introduction
+In compliance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, we hereby
+inform you about the processing of your personal data.
 
-Privacy and security are at the heart of everything we do at Aircury.
+At Aircury LTD, we apply the necessary security measures to prevent the alteration, loss, unauthorized processing, or
+access to your personal data, taking into account the current state of technology at all times, as well as to protect
+your data and maintain strict confidentiality.
 
-This privacy policy has been compiled to provide information to our users on what personal information we collect, why
-do we collect it, how we handle it, and what steps do we undertake to ensure that the information is protected.
+However, the user must be aware that internet security measures are not impregnable. We always respect the will of our
+contacts regarding the processing of their information.
 
-By submitting us your personal information, you are consenting to it being processed by us in the manner described on
-this document.
+The user is responsible for the accuracy of the information provided to us, as well as for keeping it updated. Likewise,
+the user will be responsible for any damage or harm that may arise as a result of providing false, inaccurate, or
+outdated data.
 
-## What personal information do we collect?
+## Data Controller Details
 
-When registering on our site, you may be asked to enter your name, email address or other details to help you with your
-experience.
+Company Name: AIRCURY LTD
 
-## When do we collect information?
+Company Number: 10641335
 
-We collect information from you when you register on our site, subscribe to a newsletter, contact us or enter
-information on our site.
+VAT Number: 272666087
 
-## How do we use your information?
+Registered Office: Lytchett House, 13 Freeland Park, Wareham Road, BH16 6FA, Poole, Dorset, England, UK
 
-We may use the information we collect from you in the following ways:
+Website: <https://www.aircury.com>
 
-  * To personalize your experience and to allow us to deliver the type of content and product offerings in which you
-    are most interested.
-  * To improve our website in order to provide a better service.
-  * To allow us to provide better support when responding to your customer service requests.
+Contact Email: info@aircury.com
 
-## How do we protect your information?
+Data Protection Officer: chris@aircury.com
 
-On this section we explain the key measures we have put in place to ensure your data is kept secure and processed
-appropriately at all times.
+Aircury Ltd and Aircury SL (Spain) share the system that receives the messages from their websites.
+Aircury Ltd is the controller of the messages sent through the contact form, and Aircury SL processes them on its behalf.
 
-  * We adhere strictly to the terms of the [Data Protection Act 1998][1] and any future amendments or applicable
-    legislation.
-  * We use regular Malware Scanning.
-  * Your personal information is contained behind secured networks and is only accessible by a limited number of
-    persons who have special access rights to such systems, and are required to keep the information confidential.
-    In addition, all sensitive information you supply is encrypted via [Secure Socket Layer (SSL) technology][2].
-  * We implement a variety of security measures when a user enters, submits, or accesses their information to maintain
-    the safety of your personal information.
-  * We only store and process the minimum data required to provide our services, and inform you in advance of using any
-    of our services what data that service requires.
-  * Ensure that all staff having access to personal data hold a valid [Disclosure and Barring Service certificate][3].
-  * Report any breaches of security to the data controller, the [Information Commissioner’s Office (ICO)][4] and other
-    authorities if required by law, and, in co-operation with the data controller, to data subjects.
+## Purpose of Processing
 
-## Cookies
+Contact: We will only request the essential information needed at any given time to provide our services and inform you
+about news and other content related to the Company that may be of interest to you.
 
-When you are using our website, we collect and store some information to help us deliver a better experience.
+Social Networks: We are present on various social networks. You may provide personal data through our profiles; in that
+case, the purpose of processing your data is to interact with you through that medium.
 
-For more information on why and how we use cookies, please refer to our [cookie policy][5].
+## Lawful Basis for Processing
 
-## Your data and third parties
+The lawful basis for processing is your consent, provided voluntarily when submitting your data.
+You can withdraw your consent at any time.
 
-We will not disclose any personal information we collect about you to a third party without your consent, except where
-explicitly requested by you or required by law.
+## Visits to the Websites
 
-## Right of withdrawal
+For security and to run the websites, our hosting services record technical data about visits, such as the IP address, the page and the browser.
+The lawful basis is our legitimate interest in keeping the websites secure and working.
+The firewall's records are deleted after 14 days.
 
-If you have submitted personal information through this website and wish us to cease using it for the purposes
-described above, please [contact us][6].
+## Retention Periods
 
-## About this policy
+We may access the data you publish on our social media profiles for as long as you remain a follower and do not delete
+it.
+We keep the data you send through the contact form for 2 years from the day you send it and then delete it, unless the law requires us to keep it.
 
-We have created this policy for you to read and understand our privacy policy.
+## Recipients and International Data Transfers
 
-We have made this and other policies open, so you are free to re-use and adapt them for any use. Check out
-[our license][7] for more information.
+We do not sell your data or share it with third parties for commercial purposes.
+Some suppliers receive it because the website uses their services: Amazon Web Services (hosting), Google (email, backup copies, protection of the contact form, fonts and, if you accept them, analytics), Medium (pictures and visit counter of the blog) and Squarespace (addresses typed without "www").
+They may process it outside the United Kingdom, including in the United States, subject to the safeguards required by UK GDPR, including standard contractual clauses or another recognised transfer mechanism.
+Full list: [Data Processors](/processors).
 
-We are proud to be transparent about our policies and the changes to them so we make our policy revision history
-publicly available via [our GitHub account][8].
+Our operations may also involve transferring data to Aircury SL in Spain (EU), which is covered by adequacy regulations ensuring your data remains protected.
 
-Lastly, please note that although we have made the effort to ensure that this is the correct revision of this document,
-to all effects, the only version of this document that is applicable is [the latest published revision of it][9].
+When you provide your data on our social media profiles, you should be aware that these networks are also data
+controllers and have their own privacy policies. You can review them here:
 
-[1]: https://www.gov.uk/data-protection/the-data-protection-act
-[2]: https://en.wikipedia.org/wiki/Secure_Sockets_Layer
-[3]: https://www.gov.uk/disclosure-barring-service-check/overview
-[4]: https://ico.org.uk/
-[5]: https://www.aircury.com/cookie-policy/
-[6]: https://www.aircury.com/contact-us/
-[7]: https://github.com/aircury/terms-of-service/blob/master/LICENSE
-[8]: https://github.com/aircury/terms-of-service
-[9]: https://github.com/aircury/terms-of-service/blob/master/privacy-policy.md
+X (formerly Twitter): <https://x.com/en/privacy>
+
+LinkedIn: <https://www.linkedin.com/legal/privacy-policy>
+
+## User Rights
+
+You can exercise your rights of access, rectification, erasure, and objection regarding your data by sending an email to
+info@aircury.com, as well as exercise your rights to restriction of processing and data portability. You must provide
+proof of your identity and use the subject line "Data Protection".
+
+If you are not satisfied with how your personal data is being processed, you have the right to lodge a complaint with
+the supervisory authority, the Information Commissioner's Office (ICO) at <https://ico.org.uk/>.

@@ -1,93 +1,77 @@
 # Política de privacidad
 
-## Introducción
+En cumplimiento del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo relativo a la protección de las
+personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de los mismos, (RGPD) y
+la Ley Orgánica 3/2018 de Protección de datos personales y garantía de los derechos digitales, le informamos del
+tratamiento que se da a sus datos personales.
 
-La privacidad y la seguridad están en el centro de todo lo que hacemos en Aircury.
+En Aircury SL aplicamos las medidas de seguridad necesarias para evitar la alteración, pérdida, tratamiento o acceso no
+autorizado de los datos personales, habida cuenta en todo momento del estado de la tecnología, así como para proteger
+sus datos y guardar total confidencialidad.
 
-Ésta política de privacidad ha sido recopilada para dar información a nuestros usuarios de la información personal que
-capturamos, por qué la capturamos, cómo la manipulamos, y qué pasos seguimos para asegurarnos de que la información
-está protegida.
+De todas formas, el usuario debe ser consciente de que las medidas de seguridad en Internet no son inexpugnables. Somos
+respetuosos en todo caso con la voluntad de nuestros contactos en el tratamiento de su información.
+El usuario se hace responsable de la veracidad de la información que nos proporcione así como de su actualización.
+Igualmente será responsable de cualquier daño o perjuicio que pudiera derivarse como consecuencia de que los datos
+facilitados sean falsos, inexactos o no se encuentren actualizados.
 
-Al enviarnos tu información personal, estás consintiendo a que sea procesada por nosotros de la manera que detallamos
-en éste documento.
+## Datos del responsable
 
-## ¿Qué información personal capturamos?
+AIRCURY SL
 
-Cuando te das de alta en nuestra página web, es posible que te preguntemos tu nombre, dirección de correo electrónico y
-otros datos para ayudarte con tu experiencia.
+B19713437  
 
-## ¿Cuándo capturamos ésta información?
+Calle Recogidas 35, 1º A
 
-Ésta información es capturada cuando te das de alta en nuestra página web, te suscribes a nuestro boletín, nos
-contactas o introduces información en nuestra página.
+18005 Granada
 
-## ¿Cómo usamos ésta información?
+Contacto: +34 623 00 22 36 y correo electrónico [admin@aircury.com](mailto:admin@aircury.com).
 
-Es posible que usemos la información que nos has proporcionado en alguna de las siguientes formas:
+Delegado de protección de datos: [chris@aircury.com](mailto:chris@aircury.com)
 
-  * Para personalizar tu experiencia y permitirnos entregar el tipo de contenido y ofertas de producto en las que estés
-    más interesado.
-  * Para mejorar nuestra página web con el objetivo de poderte dar un mejor servicio.
-  * Para permitirnos dar un mejor soporte a la hora de responder a consultas de atención al cliente.
+Aircury SL y Aircury Ltd (Reino Unido) comparten el sistema que recibe los mensajes de sus webs.
+Aircury Ltd es la responsable de los mensajes que se envían por el formulario de contacto, y Aircury SL los trata por cuenta de Aircury Ltd.
 
-## ¿Cómo protegemos tu información?
+## Finalidad
 
-En ésta sección explicamos las medidas clave que hemos implementado para asegurarnos de que tu información se mantiene
-segura y es procesada debidamente en todo momento.
+Contacto: Sólo solicitaremos la información imprescindible en cada momento para prestar nuestros servicios e informar de
+novedades y otros contenidos vinculados con la Empresa y que puedan ser de su interés.
 
-  * Nosotros nos guiamos estrictamente por los términos del [Data Protection Act 1998][1] y cualquier enmienda futura o
-    legislación aplicable.
-  * Usamos regularmente escáner de Malware.
-  * Tu información personal se encuentra tras redes protegidas y es sólamente accesible por un número limitado de
-    personas que tienen derechos de acceso especiales a esos sistemas, y a las que se les ha requerido que mantengan
-    la información de manera confidencial. Adicionalmente, toda la información sensible que nos proporciones ha sido
-    encriptada utilizando [Secure Socket Layer (SSL) technology][2].
-  * Implementamos un número de medidas de seguridad cuando un usuario envía o accede a su información para mantener
-    la seguridad de tu información personal.
-  * Nosotros solo guardamos y procesamos la mínima cantidad de información requerida para proveerte nuestros servicios,
-    y te informamos cuando vayas a usar el servicio de qué información ese servicio necesita.
-  * Nos aseguramos de que todos nuestros empleados que tengan acceso a la información personal tienen un [certificado
-    Disclosure and Barring Service][3] válido.
-  * Comunicaremos cualquier brecha en la seguridad a el 'Controlador de la información', el [Information Commissioner’s
-    Office (ICO)][4] y otras autoridades según requiera la ley, y, en cooperación con 'Controlador de la información',
-    a los 'Sujetos de la información'.
+Redes sociales: estamos presentes en diferentes redes sociales….puede ser que facilites datos personales a través de
+nuestro perfil, en ese caso la finalidad del tratamiento de sus datos es interactuar a través de ese medio.
 
-## Cookies
+## Base legítima del tratamiento
 
-Cuando estás usando nuestra página web, capturamos y guardamos información para ayudarnos a proporcionarte una mejor
-experiencia.
+Porque nos da el consentimiento al facilitar sus datos voluntariamente.
+Puede retirar su consentimiento en cualquier momento.
 
-Para más información acerca de por qué y cómo usamos las cookies, por favor lee nuestra [política de cookies][5].
+## Visitas a las webs
 
-## Tu información y terceros
+Por seguridad y para el funcionamiento de las webs, nuestros servicios de alojamiento registran datos técnicos de las visitas, como la dirección IP, la página y el navegador.
+La base legítima es nuestro interés legítimo en que las webs sean seguras y funcionen.
+Los registros del cortafuegos se borran a los 14 días.
 
-Nosotros no entregaremos ninguna información personal que capturamos de tí a ningún tercero sin tu consentimiento,
-excepto cuando se nos requiera de manera explícita por tí o por la ley.
+## Tiempos de conservación
 
-## Derecho de disentimiento
+Podremos acceder a los datos que publiquen en nuestro perfil de redes sociales mientras sean seguidores nuestros y no
+los supriman.
+Conservamos los datos que nos envía por el formulario durante 2 años desde que los envía y después los suprimimos, salvo que una ley obligue a conservarlos.
 
-Si has nos has enviado información personal a través de nuestra página web y deseas que la dejemos de utilizar para
-los fines que listamos más arriba, por favor, [contactanos][6].
+## Destinatarios y transferencias internacionales de datos
 
-## Acerca de ésta política
+No vendemos sus datos ni los cedemos a terceros con fines comerciales.
+Algunos proveedores los reciben porque la web usa sus servicios: Amazon Web Services (alojamiento), Google (correo electrónico, copias de seguridad, protección del formulario de contacto, tipos de letra y, si usted las acepta, estadísticas) y Medium (imágenes y contador de visitas del blog).
+Pueden tratarlos fuera del Espacio Económico Europeo, incluido Estados Unidos, con las garantías exigidas por el RGPD y el UK GDPR, incluidas las cláusulas contractuales tipo u otros mecanismos de transferencia reconocidos.
+Lista completa: [Procesadores de datos](/procesadores).
 
-Hemos creado ésta política para que leas y entiendas nuestra política de privacidad.
+Cuando facilita sus datos en nuestros perfiles de redes sociales, debe ser consciente de que dichas redes también son responsables del tratamiento y tienen sus propias políticas de privacidad, puede consultarlas:
 
-Hemos liberado ésta y otras políticas, por lo que eres libre de reutilizarlas y adaptarlas para cualquier uso. Mira
-[nuestra licencia][7] para más información.
+X (antes Twitter) <https://x.com/es/privacy>
 
-Estamos orgullosos de ser transparentes en nuestras políticas y los cambios que hacemos en las mismas por lo que hemos
-hecho nuestro historial de cambios de las políticas disponible en [nuestra cuenta de GitHub][8].
+Linkedln, <https://es.linkedin.com/legal/privacy-policy>
 
-Por último, ten en cuenta que somos una empresa inglesa y aunque hayamos traducido éste documento para que te resulte
-más fácil de leer, la única versión válida a todos los efectos es [la última versión en inglés del mismo][9].
+## Derechos de los usuarios
 
-[1]: https://www.gov.uk/data-protection/the-data-protection-act
-[2]: https://es.wikipedia.org/wiki/Transport_Layer_Security
-[3]: https://www.gov.uk/disclosure-barring-service-check/overview
-[4]: https://ico.org.uk/
-[5]: https://github.com/aircury/terms-of-service/blob/master/cookie-policy.md
-[6]: https://www.aircury.com/contact-us/
-[7]: https://github.com/aircury/terms-of-service/blob/master/LICENSE
-[8]: https://github.com/aircury/terms-of-service
-[9]: https://github.com/aircury/terms-of-service/blob/master/privacy-policy.md
+Puedes ejercer tus derechos de acceso, modificación, supresión y oposición de sus datos en el correo electrónico admin@aircury.com,  así como ejercitar los derechos de limitación y portabilidad o mediante correo postal a la dirección arriba indicada, debiendo acreditar su identidad y poniendo como asunto “Protección de datos”.
+
+Puede presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es) si no está conforme con el tratamiento de sus datos personales.

@@ -1,108 +1,112 @@
-# Cookie policy
+# Cookie Policy
 
-## What are cookies?
+## INFORMATION ABOUT COOKIES
 
-A cookie is a small text file that this website saves on your computer or mobile device when you visit this site.
+In accordance with the Privacy and Electronic Communications Regulations (PECR), in relation to the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018 (DPA 2018), it is mandatory to obtain the express consent of the user of all web pages that use non-essential cookies, before they navigate through them.
 
-It enables our website to remember your actions and preferences (such as login, language, font size and other display
-preferences) over a period of time, so you don’t have to keep re-entering them whenever you come back to the site or
-browse from one page to another.
+## WHAT ARE COOKIES?
 
-They are common practice with almost all professional websites, to improve your experience and deliver a page tailored
-to you. On this page, we describe what information they gather, how we use it and why we sometimes need to store these
-cookies.
+Cookies and other similar technologies such as local shared objects, flash cookies or pixels, are tools used by Web servers to store and retrieve information about their visitors, as well as to offer the correct functioning of the site.
 
-For more information on cookies see the [Wikipedia article on HTTP Cookies][1], the [Cookies page by the Information
-Commissioner's Office][2] or [Google][3].
+Through the use of these devices, the Web server is able to remember some data concerning the user, such as their preferences for viewing the pages of that server, name and password, products that interest them most, etc.
 
-## How do we use cookies?
+## COOKIES AFFECTED BY REGULATIONS AND EXEMPT COOKIES
 
-We use cookies for a variety of reasons detailed below. Unfortunately in most cases, it is not possible to disable
-cookies without completely disabling the functionality and features they add to this site.
+According to UK and EU regulations, the cookies that require informed consent from the user are analytical cookies and advertising and affiliation cookies, with the exception of those of a technical nature and those necessary for the operation of the website or the provision of services expressly requested by the user.
 
-It is recommended that you leave on all cookies if you are not sure whether you need them or not, in case they are used
-to provide a service that you use.
+## TYPES OF COOKIES
 
-## The cookies we set
+### ACCORDING TO PURPOSE
 
-### Our cookies
+**Technical and functional cookies:** are those that allow the user to navigate through a web page, platform or application and use the different options or services that exist on it.
 
-We use cookies when you are logged in so that we can remember this fact. This prevents you from having to log in every
-single time you visit our page. These cookies are typically removed or cleared when you log out to ensure that you can
-only access restricted features and areas when logged in.
+**Analytical cookies:** are those that allow the party responsible for them to monitor and analyze the behavior of the users of the websites to which they are linked. The information collected through this type of cookies is used to measure the activity of the websites, application or platform and to create navigation profiles of the users of these sites, applications and platforms, in order to introduce improvements based on the analysis of the usage data made by the users of the service.
 
-When you submit data through a form such as those found on contact pages.
+**Advertising cookies:** are those that allow the management, in the most efficient way possible, of the advertising spaces that, where appropriate, the editor has included on a web page, application or platform from which the requested service is provided based on criteria such as the edited content or the frequency in which the ads are shown.
 
-### Third party cookies
+**Behavioral advertising cookies:** collect information on the preferences and personal choices of the user (retargeting) to allow the management, in the most efficient way possible, of the advertising spaces that, where appropriate, the editor has included on a web page, application or platform from which the requested service is provided.
 
-We also use cookies provided by trusted third parties. The following section details which third party cookies you
-might encounter through this site.
+**Social cookies:** are set by social media platforms on the services to allow you to share content with your friends and networks. Social media platforms have the ability to track your online activity outside of the Services. This may affect the content and messages you see on other services you visit.
 
-This site uses Google Analytics which is one of the most widespread and trusted analytics solution on the web for
-helping us to understand how you use the site and ways that we can improve your experience.
+**Affiliate cookies:** allow tracking of visits from other websites, with which the website establishes an affiliation contract (affiliation companies).
 
-These cookies may track things such as how long you spend on the site and the pages that you visit so we can continue
-to produce engaging content.
+**Security cookies:** store encrypted information to prevent the data stored in them from being vulnerable to malicious attacks by third parties.
 
-For more information on Google Analytics cookies, see the [official Google Analytics page][4].
+### ACCORDING TO OWNERSHIP
 
-## Giving us your permission to use cookies
+**Own cookies (First-party):** are those that are sent to the user's terminal equipment from a computer or domain managed by the editor itself and from which the service requested by the user is provided.
 
-If your browser is set to accept cookies, we take this, and your continued use of our site as acceptance of our cookie
-policy.
+**Third-party cookies:** are those that are sent to the user's terminal equipment from a computer or domain that is not managed by the editor, but by another entity that processes the data obtained through the cookies.
 
-If you wish not to accept the use of cookies, or to delete any that have already been set, you can find out how below.
+### ACCORDING TO THE RETENTION PERIOD
 
-## Deleting and disabling cookies
+**Session cookies:** are a type of cookie designed to collect and store data while the user accesses a web page.
 
-You can prevent the setting of cookies by adjusting the settings on your browser.
+**Persistent cookies:** are a type of cookie in which the data is still stored in the terminal and can be accessed and processed during a period defined by the person responsible for the cookie, which can range from a few minutes to several years.
 
-Be aware that disabling cookies will affect the functionality of this and many other websites that you visit.
+## COOKIES USED ON THIS WEBSITE
 
-Disabling cookies will usually result in also disabling certain functionality and features of this site. Therefore
-it is recommended that you do not disable cookies.
+### Mandatory cookies
 
-If you want to disable cookies, you will need to follow different steps depending on the web browser that you are
-using. On [this website][5] you can find out how to disable them.
+| Proprietor | Cookie | Purpose | Duration |
+|------------|--------|---------|----------|
+| Aircury | PHPSESSID | Keep the user session active (flash messages, forms, etc.) | Session |
+| Aircury | cookieConsent | Cookie required to remember the user's cookie preferences (accept or reject analytics) | 12 months |
+| Google | _GRECAPTCHA | Tells people from automated programs on the contact form | 180 days |
+| Medium | _cfuvid | Tells apart visitors who share an IP address | Until the browser is closed |
+| Squarespace | crumb | Protects against forged requests | Until the browser is closed |
 
-If you want to view or delete any cookie that has already been set, you can do so from your web browser settings too.
-On [this website][6] you can find out more information about how to [view][7] or [delete them][8].
+### Optional cookies
 
-## More information
+| Proprietor | Cookie | Purpose | Duration |
+|------------|--------|---------|----------|
+| Google Analytics | _ga | ID used to distinguish users and analyse web traffic | Variable (typically 2 years) |
+| Google Analytics | \_ga\_&lt;identifier&gt; | Keeps the state of the session | 2 years |
 
-Hopefully that has clarified things for you and as was previously mentioned if there is something that you are not sure
-whether you need to disable them or not it is usually safer to leave cookies enabled in case it does interact with one
-of the features you use on our site.
+## PROCESSING OF PERSONAL DATA
 
-However if you are still looking for more information about how we use cookies, then you can contact us through [one of
-our contact methods][9].
+Aircury Ltd is the Data Controller of the Data Subject's personal data and informs you that these data will be processed in accordance with the provisions of the UK GDPR and the DPA 2018, therefore the following processing information is provided:
 
-## About this policy
+**Purposes of the processing:** as specified in the section on cookies used on this website.
 
-We have created this policy for you to understand what cookies are, how we use them and how to disable or delete them
-if you wish to.
+**Legitimization of the processing:** except in cases where it is necessary for web navigation, by consent of the data subject (Art. 6.1.a UK GDPR).
 
-We have made this and other policies open, so you are free to re-use and adapt them for any use. Check out
-[our license][10] for more information.
+**Data retention criteria:** as specified in the section on the cookies used on the website.
 
-This policy is part of our wider [privacy policy][11].
+**Data communication:** data will not be communicated to third parties, except in cookies owned by third parties or by legal obligation.
 
-We are proud to be transparent about our policies and the changes to them so we make our policy revision history
-publicly available via [our GitHub account][12].
+**Rights of the Data Subject:**
 
-Lastly, please note that although we have made the effort to ensure that this is the correct revision of this document,
-to all effects, the only version of this document that is applicable is [the latest published revision of it][13].
+- Right to withdraw consent at any time
+- Right of access, rectification, portability and erasure of your data, and restriction or objection to its processing
+- Right to lodge a complaint with the Supervisory Authority (Information Commissioner's Office - www.ico.org.uk) if you consider that the processing does not comply with current regulations
 
-[1]:  https://en.wikipedia.org/wiki/HTTP_cookie
-[2]:  https://ico.org.uk/for-the-public/online/cookies/
-[3]:  http://lmgtfy.com/?q=What+are+cookies%3F
-[4]:  https://analytics.google.com/
-[5]:  https://www.aboutcookies.org/how-to-control-cookies/
-[6]:  http://www.whatarecookies.com/
-[7]:  http://www.whatarecookies.com/view.asp
-[8]:  http://www.whatarecookies.com/delete.asp
-[9]:  https://www.aircury.com/contact-us/
-[10]: https://github.com/aircury/terms-of-service/blob/master/LICENSE
-[11]: https://www.aircury.com/privacy-policy/
-[12]: https://github.com/aircury/terms-of-service
-[13]: https://github.com/aircury/terms-of-service/blob/master/cookie-policy.md
+**Contact information to exercise your rights:**
+
+Company Name: Aircury Ltd (Company No. 10641335, VAT No. 272666087)
+
+Registered Office: Lytchett House, 13 Freeland Park, Wareham Road, Poole, Dorset, BH16 6FA, England, UK.
+
+E-mail: info@aircury.com
+
+## COOKIE CONFIGURATION PANEL
+
+From this panel you can configure the cookies that the website can install in your browser, except for technical or functional cookies that are necessary for navigation and the use of the different options or services offered.
+
+<a href="#" class="open-cookie-settings">Open cookie configuration panel</a>
+
+## HOW TO MANAGE COOKIES FROM THE BROWSER
+
+**Delete cookies from the device:** Cookies that are already on a device can be deleted by clearing the browser history, which deletes cookies from all visited websites. However, some saved information may also be lost (for example, login data or website preferences).
+
+**Manage site-specific cookies:** For more precise control of site-specific cookies, users can adjust their privacy and cookie settings in the browser.
+
+**Block cookies:** Although most modern browsers can be configured to prevent cookies from being installed on devices, this may require manual adjustment of certain preferences each time a site or page is visited. In addition, some services and features may not work properly (for example, profile logins).
+
+## HOW TO DELETE COOKIES FROM THE MOST COMMON BROWSERS
+
+- [Chrome](http://support.google.com/chrome/answer/95647?hl=en)
+- [Edge](https://support.microsoft.com/en-gb/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09)
+- [Firefox](https://www.mozilla.org/en-US/privacy/websites/#cookies)
+- [Safari](https://support.apple.com/en-gb/guide/safari/sfri11471/mac)
+- [Opera](https://help.opera.com/en/latest/security-and-privacy/#clearBrowsingData)

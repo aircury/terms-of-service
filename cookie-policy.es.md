@@ -1,112 +1,107 @@
 # Política de cookies
 
-## ¿Qué son las cookies?
+## INFORMACIÓN SOBRE COOKIES
 
-Una cookies es un pequeño fichero de texto que ésta página web guarda en tu ordenador o dispositivo móvil cuando
-visitas éste sitio.
+Conforme con la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI), en relación con el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, General de Protección de Datos (GDPR) y la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos y Garantía de los Derechos Digitales (LOPDGDD), es obligado obtener el consentimiento expreso del usuario de todas las páginas web que usan cookies prescindibles, antes de que este navegue por ellas.
 
-Las cookies permiten a nuestra página web recordar tus acciones y preferencias (como iniciar sesión, idioma, tamaño de
-la fuente y otras preferencias de pantalla) durante un período de tiempo, para que no tengas que continuadamente tener
-que volver a seleccionar tus preferencias cuando vuelves a la página o navegas de una página a otra.
+## ¿QUÉ SON LAS COOKIES?
 
-Las cookies son una práctica habitual en casi todas las páginas web profesionales, para mejorar tu experiencia y
-mostrarte una página personalizada. En ésta página, te explicamos qué información recolectan, cómo la usamos y por qué
-necesitamos usar éstas cookies.
+Las cookies y otras tecnologías similares tales como local shared objects, flash cookies o píxeles, son herramientas empleadas por los servidores Web para almacenar y recuperar información acerca de sus visitantes, así como para ofrecer un correcto funcionamiento del sitio.
 
-Para más información sobre las cookies visita el [artículo en la Wikipedia sobre las cookies][1], la [página sobre
- cookies en el Information Commissioner's Office][2] or [Google][3].
+Mediante el uso de estos dispositivos se permite al servidor Web recordar algunos datos concernientes al usuario, como sus preferencias para la visualización de las páginas de ese servidor, nombre y contraseña, productos que más le interesan, etc.
 
-## ¿Cómo usamos las cookies?
+## COOKIES AFECTADAS POR LA NORMATIVA Y COOKIES EXCEPTUADAS
 
-Usamos las cookies por varias razones explicadas más abajo. Desafortunadamente en la mayoría de los casos, no es
-posible deshabilitar las cookies sin deshabilitar completamente la funcionalidad y las características que aportan a
-éste sitio.
+Según la directiva de la UE, las cookies que requieren el consentimiento informado por parte del usuario son las cookies de analítica y las de publicidad y afiliación, quedando exceptuadas las de carácter técnico y las necesarias para el funcionamiento del sitio web o la prestación de servicios expresamente solicitados por el usuario.
 
-Se recomienda que dejes activadas todas las cookies si no estás seguro de si las necesitas, en caso de que se
-necesiten para proveer el servicio que estés utilizando.
+## TIPOS DE COOKIES
 
-## Las cookies que usamos
+### SEGÚN LA FINALIDAD
 
-### Nuestras cookies
+**Cookies técnicas y funcionales:** son aquellas que permiten al usuario la navegación a través de una página web, plataforma o aplicación y la utilización de las diferentes opciones o servicios que en ella existan.
 
-Usamos cookies cuando inicias sesión para que podamos recordar que lo has hecho. Ésto evita que tengas que iniciar
-sesión cada vez que visitas nuestra página. Éstas cookies se borran normalmente cuando cierras la sesión para asegurar
-que tú eres el único que puede entrar a las características restringidas y áreas accesibles cuando inicias sesión.
+**Cookies analíticas:** son aquellas que permiten al responsable de las mismas el seguimiento y análisis del comportamiento de los usuarios de los sitios web a los que están vinculadas. La información recogida mediante este tipo de cookies se utiliza en la medición de la actividad de los sitios web, aplicación o plataforma y para la elaboración de perfiles de navegación de los usuarios de dichos sitios, aplicaciones y plataformas, con el fin de introducir mejoras en función del análisis de los datos de uso que hacen los usuarios del servicio.
 
-Cuando nos mandas tu información usando un formulario como los de las páginas de contacto.
+**Cookies publicitarias:** son aquellas que permiten la gestión, de la forma más eficaz posible, de los espacios publicitarios que, en su caso, el editor haya incluido en una página web, aplicación o plataforma desde la que presta el servicio solicitado en base a criterios como el contenido editado o la frecuencia en la que se muestran los anuncios.
 
-### Cookies de terceros
+**Cookies de publicidad comportamental:** recogen información sobre las preferencias y elecciones personales del usuario (retargeting) para permitir la gestión, de la forma más eficaz posible, de los espacios publicitarios que, en su caso, el editor haya incluido en una página web, aplicación o plataforma desde la que presta el servicio solicitado.
 
-Nosotros también proveemos de cookies de terceros de confianza. Ésta sección detalla qué cookies de terceros pudieras
-encontrar navegando en éste sitio.
+**Cookies sociales:** son establecidas por las plataformas de redes sociales en los servicios para permitirle compartir contenido con sus amigos y redes. Las plataformas de medios sociales tienen la capacidad de rastrear su actividad en línea fuera de los Servicios. Esto puede afectar al contenido y los mensajes que ve en otros servicios que visita.
 
-Éste sitio web usa Google Analytics que es una de las soluciones analíticas más implementada en la web para ayudarnos
-a entender cómo utilizas éste sitio y formas en las que podemos mejorar tu experiencia.
+**Cookies de afiliados:** permiten hacer un seguimiento de las visitas procedentes de otras webs, con las que el sitio web establece un contrato de afiliación (empresas de afiliación).
 
-Éstas cookies pueden capturar información como cuánto tiempo estás en la página y qué páginas visitas, para que podamos
-continuar creando contenidos interesantes.
+**Cookies de seguridad:** almacenan información cifrada para evitar que los datos guardados en ellas sean vulnerables a ataques maliciosos de terceros.
 
-Para más información acerca de las cookies de Google Analytics, dirígete a la [página oficial de Google Analytics][4].
+### SEGÚN LA PROPIEDAD
 
-## Darnos tu consentimiento para el uso de cookies
+**Cookies propias:** son aquellas que se envían al equipo terminal del usuario desde un equipo o dominio gestionado por el propio editor y desde el que se presta el servicio solicitado por el usuario.
 
-Si tu navegador está configurado para aceptar cookies, nosotros entenderemos ésto, y tu uso continuado de nuestra
-página web como aceptación de nuestra política de cookies.
+**Cookies de terceros:** son aquellas que se envían al equipo terminal del usuario desde un equipo o dominio que no es gestionado por el editor, sino por otra entidad que trata los datos obtenidos través de las cookies.
 
-Si no deseas aceptar el uso de cookies, o para borrar alguna que ya haya sido establecida, puedes averiguar cómo más
-abajo.
+### SEGÚN EL PLAZO DE CONSERVACIÓN
 
-## Borrando y deshabilitando cookies
+**Cookies de sesión:** son un tipo de cookies diseñadas para recabar y almacenar datos mientras el usuario accede a una página web.
 
-Puedes prevenir que se establezcan cookies ajustando la configuración de tu navegador.
+**Cookies persistentes:** son un tipo de cookies en el que los datos siguen almacenados en el terminal y pueden ser accedidos y tratados durante un período definido por el responsable de la cookie, y que puede ir de unos minutos a varios años.
 
-Ten en cuenta que deshabilitar las cookies afectará a la funcionalidad de ésta y de otras muchas páginas webs que
-visites.
+## COOKIES UTILIZADAS EN ESTE SITIO WEB
 
-Deshabilitar las cookies normalmente también resultará en la deshabilitación de cierta funcionalidad y características
-de éste sitio. Por consiguiente no es recomendable que deshabilites las cookies.
+### Cookies obligatorias
 
-Si quieres deshabilitar las cookies, tendrás que seguir unos pasos diferentes dependiendo del navegador web que
-utilices. En [ésta página web][5] puedes encontrar información de cómo deshabilitarlas.
+| Propiedad | Cookie | Finalidad | Plazo |
+|-----------|--------|-----------|-------|
+| Aircury | PHPSESSID | Mantener la sesión del usuario activa (flash messages, formularios, etc.) | Sesión |
+| Aircury | cookieConsent | Cookie necesaria para recordar las preferencias de cookies del usuario (aceptar o rechazar analíticas) | 12 meses |
+| Google | _GRECAPTCHA | Distinguir a personas de programas automáticos en el formulario de contacto | 180 días |
+| Medium | _cfuvid | Distinguir a visitantes que comparten dirección IP | Hasta cerrar el navegador |
 
-Si quieres ver o borrar alguna cookie que ya ha sido establecida, lo puedes hacer desde la configuración del navegador
-web que utilices. En [ésta página web][6] puedes encontrar información de cómo [verlas][7] o [borrarlas][8].
+### Cookies opcionales
 
-## Más información
+| Propiedad | Cookie | Finalidad | Plazo |
+|-----------|--------|-----------|-------|
+| Google Analytics | _ga | ID utilizado para distinguir a los usuarios y analizar el tráfico de la web | Variable (habitualmente 2 años) |
+| Google Analytics | \_ga\_&lt;identificador&gt; | Mantener el estado de la sesión | 2 años |
 
-Esperamos que ésto haya clarificado tus dudas y como hemos mencionado anteriormente, si no estás seguro de si necesitas
-desactivarlas o no es normalmente más seguro dejar las cookies activadas en caso de que interactúen con alguna de la
-funcionalidad de nuestra página que utilices.
+## TRATAMIENTO DE DATOS PERSONALES
 
-Sin embargo, si deseas saber más acerca de cómo nosotros usamos las cookies, entonces nos puedes contactar a través
-de [alguno de nuestros métodos de contacto][9]
+AIRCURY SL es el Responsable del tratamiento de los datos personales del Interesado y le informa de que estos datos serán tratados de conformidad con lo dispuesto en el Reglamento (UE) 2016/679, de 27 de abril de 2016 (GDPR), por lo que se le facilita la siguiente información del tratamiento:
 
-## Acerca de ésta política
+**Fines del tratamiento:** según se especifica en el apartado de cookies que se utilizan en este sitio web.
 
-Hemos creado ésta política para que entiendas lo que son las cookies, cómo las usamos y cómo deshabilitarlas o
-borrarlas si así lo deseas.
+**Legitimación del tratamiento:** salvo en los casos en los que resulte necesario para la navegación por la web, por consentimiento del interesado (art. 6.1.a GDPR).
 
-Hemos liberado ésta y otras políticas, por lo que eres libre de reutilizarlas y adaptarlas para cualquier uso. Mira
-[nuestra licencia][10] para más información.
+**Criterios de conservación de los datos:** según se especifica en el apartado de cookies utilizadas en la web.
 
-Ésta política es parte de nuestra [política de privacidad][11].
+**Comunicación de los datos:** no se comunicarán los datos a terceros, excepto en cookies propiedad de terceros o por obligación legal.
 
-Estamos orgullosos de ser transparentes en nuestras políticas y los cambios que hacemos en las mismas por lo que hemos
-hecho nuestro historial de cambios de las políticas disponible en [nuestra cuenta de GitHub][12].
+**Derechos que asisten al Interesado:**
 
-Por último, ten en cuenta que somos una empresa inglesa y aunque hayamos traducido éste documento para que te resulte
-más fácil de leer, la única versión válida a todos los efectos es [la última versión en inglés del mismo][13].
+- Derecho a retirar el consentimiento en cualquier momento
+- Derecho de acceso, rectificación, portabilidad y supresión de sus datos, y de limitación u oposición a su tratamiento
+- Derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es) si no está conforme con el tratamiento de sus datos personales
 
-[1]:  https://es.wikipedia.org/wiki/Cookie_(inform%C3%A1tica)
-[2]:  https://ico.org.uk/for-the-public/online/cookies/
-[3]:  http://lmgtfy.com/?q=Que+son+las+cookies%3F
-[4]:  https://analytics.google.com/
-[5]:  https://www.aboutcookies.org/how-to-control-cookies/
-[6]:  http://www.allaboutcookies.org/es/
-[7]:  http://es.wikihow.com/ver-las-cookies
-[8]:  http://es.wikihow.com/eliminar-las-cookies-del-navegador
-[9]:  https://www.aircury.com/contact-us/
-[10]: https://github.com/aircury/terms-of-service/blob/master/LICENSE
-[11]: https://www.aircury.com/privacy-policy/
-[12]: https://github.com/aircury/terms-of-service
-[13]: https://github.com/aircury/terms-of-service/blob/master/cookie-policy.md
+**Datos de contacto para ejercer sus derechos:**
+
+AIRCURY SL. C/ RECOGIDAS, 35 1º A - 18005 GRANADA (Granada). E-mail: admin@aircury.com
+
+## PANEL DE CONFIGURACIÓN DE COOKIES
+
+Desde este panel podrá configurar las cookies que el sitio web puede instalar en su navegador, excepto las cookies técnicas o funcionales que son necesarias para la navegación y la utilización de las diferentes opciones o servicios que se ofrecen.
+
+<a href="#" class="open-cookie-settings">Abrir panel de configuración de cookies</a>
+
+## CÓMO GESTIONAR LAS COOKIES DESDE EL NAVEGADOR
+
+**Eliminar las cookies del dispositivo:** Las cookies que ya están en un dispositivo se pueden eliminar borrando el historial del navegador, con lo que se suprimen las cookies de todos los sitios web visitados. Sin embargo, también se puede perder parte de la información guardada (por ejemplo, los datos de inicio de sesión o las preferencias de sitio web).
+
+**Gestionar las cookies específicas del sitio:** Para tener un control más preciso de las cookies específicas de cada sitio, los usuarios pueden ajustar su configuración de privacidad y cookies en el navegador.
+
+**Bloquear las cookies:** Aunque la mayoría de los navegadores modernos se pueden configurar para evitar que se instalen cookies en los dispositivos, eso puede obligar al ajuste manual de determinadas preferencias cada vez que se visite un sitio o página. Además, algunos servicios y características pueden no funcionar correctamente (por ejemplo, los inicios de sesión con perfil).
+
+## CÓMO ELIMINAR LAS COOKIES DE LOS NAVEGADORES MÁS COMUNES
+
+- [Chrome](http://support.google.com/chrome/answer/95647?hl=es)
+- [Edge](https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09)
+- [Firefox](https://www.mozilla.org/es-ES/privacy/websites/#cookies)
+- [Safari](https://support.apple.com/es-es/guide/safari/sfri11471/mac)
+- [Opera](https://help.opera.com/en/latest/security-and-privacy/#clearBrowsingData)
